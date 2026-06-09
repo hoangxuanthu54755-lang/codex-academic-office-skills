@@ -1,0 +1,4 @@
+interface:
+  display_name: "可见学术PPT"
+  short_description: "模板化学术PPT可见逐页生成公式资产备注完整验收流程"
+  default_prompt: "Use $pptx-visible-academic-deck-zh to create a visible PowerPoint academic deck from my paper and template."

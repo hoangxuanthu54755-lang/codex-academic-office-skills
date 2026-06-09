@@ -1,0 +1,4 @@
+interface:
+  display_name: "Visio机制图"
+  short_description: "可见Visio机制图技术路线图三列正交自动化绘制流程"
+  default_prompt: "Use $visio-mechanism-diagram-zh to draw a polished visible Visio mechanism diagram from my research framework."

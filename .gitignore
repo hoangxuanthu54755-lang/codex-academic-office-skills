@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.tmp
+*.log
+*.aux
+*.out
+*.uploading.cfg
+.env
+.env.*
+~$*
